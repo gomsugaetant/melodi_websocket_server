@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../melodi_storage_server"
+		},
+		{
+			"path": "../melodi_mcp_server"
+		},
+		{
+			"path": "../melodi_launcher"
+		},
+		{
+			"path": "../melodijs"
+		},
+		{
+			"path": "../melodi_chat_server"
+		}
+	],
+	"settings": {}
+}
